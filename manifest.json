@@ -1,0 +1,1 @@
+{"name": "LTR: Tam Quốc Bá Nghiệp", "short_name": "LTR Tam Quốc", "start_url": "./index.html", "scope": "./", "display": "standalone", "orientation": "portrait", "background_color": "#14100d", "theme_color": "#14100d", "lang": "vi", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
